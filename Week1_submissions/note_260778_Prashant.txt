@@ -1,2 +1,0 @@
-Did not got any error while writting the code but got many errors while connecting vs code and git hub.
-i got some errors while running the code although the code was fine but the shortcut key which assigned for running the code was not working. 
