@@ -1,0 +1,8 @@
+Video: Traffic.mp4, 40 seconds (compilation of traffic clips).
+Riders counted: 27; possible no-helmet: 4.
+Settings: CONF = 0.3, MIN_FRAMES = 5, to limit false and very short detections.
+CONF = 0.4 kept missing many riders.
+Mistake: 1 no-helmet case wasn't even an actual rider, only a lady walking.
+Error and fix: Hit this error:
+"requirements: Ultralytics requirement ['lap>=0.5.12'] not found, attempting AutoUpdate..."
+But it got AutoUpdated and worked fine.

@@ -1,0 +1,28 @@
+rider_id,first_frame,time_sec,label,status
+1,0,0.0,With Helmet,Helmet
+2,0,0.0,With Helmet,Helmet
+3,0,0.0,Without Helmet,Possible no-helmet
+10,48,1.92,With Helmet,Helmet
+11,48,1.92,With Helmet,Helmet
+12,75,3.0,With Helmet,Helmet
+30,143,5.72,With Helmet,Helmet
+34,163,6.52,With Helmet,Helmet
+47,246,9.84,With Helmet,Helmet
+64,535,21.4,Without Helmet,Possible no-helmet
+70,547,21.88,Without Helmet,Possible no-helmet
+73,550,22.0,Without Helmet,Possible no-helmet
+74,652,26.08,With Helmet,Helmet
+75,652,26.08,With Helmet,Helmet
+76,652,26.08,With Helmet,Helmet
+80,674,26.96,With Helmet,Helmet
+84,718,28.72,With Helmet,Helmet
+86,749,29.96,With Helmet,Helmet
+88,763,30.52,With Helmet,Helmet
+89,775,31.0,With Helmet,Helmet
+98,822,32.88,With Helmet,Helmet
+101,843,33.72,With Helmet,Helmet
+105,883,35.32,With Helmet,Helmet
+107,896,35.84,With Helmet,Helmet
+127,943,37.72,With Helmet,Helmet
+128,971,38.84,With Helmet,Helmet
+129,980,39.2,With Helmet,Helmet
