@@ -1,0 +1,4 @@
+I tried several videos, one whose result I am uploading is of 10 sec.
+4 riders were counted 1 was possible no helmet.
+
+I set the confidence threshold to CONF = 0.4 to filter out false background detections and used MIN_FRAMES = 5 so that brief 1-to-4 frame tracker glitches were excluded from the final count. 

@@ -1,0 +1,5 @@
+rider_id,first_frame,time_sec,label,status
+1,0,0.0,With Helmet,Helmet
+3,31,1.03,With Helmet,Helmet
+16,75,2.5,Without Helmet,Possible no-helmet
+22,117,3.9,With Helmet,Helmet
