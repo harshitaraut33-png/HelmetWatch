@@ -1,1 +1,3 @@
-video length is 6sec, total no. of riders detected is 11 , and no. of possible no helmets riders is 1 [at CONF = 0.4 MIN_FRAMES = 5].
+video length is 6sec, 
+total no. of riders detected is 11 , and no. of possible no helmets riders is 1
+at CONF = 0.4 MIN_FRAMES = 5 because even at conf = 0.3 the no. of riders detected were same and at less than 0.3 there were some false no helmet detections.
